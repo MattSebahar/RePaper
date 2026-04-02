@@ -1,0 +1,41 @@
+# RePaper .gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# Copilot/Agents
+.copilot/
+.github/agents/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+*.log
+*.tmp
+*.swp
+
+# Ignore local settings and IDE files
+*.local
+*.idea/
